@@ -11,7 +11,7 @@ COPY pyproject.toml uv.lock* /app/
 COPY app.py /app/app.py
 COPY src/ /app/src/
 
-RUN uv sync --no-dev
+RUN uv sync --no-dev --no-install-project
 
 # On expose le port 80
 EXPOSE 80
